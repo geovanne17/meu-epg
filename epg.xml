@@ -27,114 +27,6 @@
   <channel id="globoplay">
     <display-name lang="pt">Globo Play Novelas</display-name>
   </channel>
-  <programme start="20261222210000 -0300" stop="20261222213000 -0300" channel="tvcamara">
-    <title lang="pt">Documentário Artérias</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261222213000 -0300" stop="20261222220000 -0300" channel="tvcamara">
-    <title lang="pt">Parlamento Brasil</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261222220000 -0300" stop="20261223003000 -0300" channel="tvcamara">
-    <title lang="pt">Comissão de Viação e Transportes - Audiência Pública</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223003000 -0300" stop="20261223030000 -0300" channel="tvcamara">
-    <title lang="pt">Comissão de Agricultura - Audiência Pública</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223030000 -0300" stop="20261223033000 -0300" channel="tvcamara">
-    <title lang="pt">Interprogramas</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223033000 -0300" stop="20261223040000 -0300" channel="tvcamara">
-    <title lang="pt">Palavra Aberta</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223040000 -0300" stop="20261223041500 -0300" channel="tvcamara">
-    <title lang="pt">Documentário Secretaria da Mulher</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223041500 -0300" stop="20261223043000 -0300" channel="tvcamara">
-    <title lang="pt">Aprendendo Libras</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223043000 -0300" stop="20261223044500 -0300" channel="tvcamara">
-    <title lang="pt">Palavra Aberta</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223044500 -0300" stop="20261223050000 -0300" channel="tvcamara">
-    <title lang="pt">Palavra Aberta</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223050000 -0300" stop="20261223053000 -0300" channel="tvcamara">
-    <title lang="pt">Câmara Informa</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223053000 -0300" stop="20261223060000 -0300" channel="tvcamara">
-    <title lang="pt">Ponto de Vista</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223060000 -0300" stop="20261223070000 -0300" channel="tvcamara">
-    <title lang="pt">Expressão Nacional</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223070000 -0300" stop="20261223100000 -0300" channel="tvcamara">
-    <title lang="pt">Comissão de Ciência, Tecnologia e Inovação - Audiência Pública</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223100000 -0300" stop="20261223110000 -0300" channel="tvcamara">
-    <title lang="pt">Elas Pautam</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223110000 -0300" stop="20261223120000 -0300" channel="tvcamara">
-    <title lang="pt">Participação Popular</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223120000 -0300" stop="20261223143000 -0300" channel="tvcamara">
-    <title lang="pt">Comissão de Educação - Audiência Pública</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223143000 -0300" stop="20261223150000 -0300" channel="tvcamara">
-    <title lang="pt">Fatos e Opiniões</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223150000 -0300" stop="20261223160000 -0300" channel="tvcamara">
-    <title lang="pt">Elas Pautam</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223160000 -0300" stop="20261223170000 -0300" channel="tvcamara">
-    <title lang="pt">Ponto de Vista</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223170000 -0300" stop="20261223173000 -0300" channel="tvcamara">
-    <title lang="pt">Câmara Debate</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223173000 -0300" stop="20261223183000 -0300" channel="tvcamara">
-    <title lang="pt">Participação Popular</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223183000 -0300" stop="20261223190000 -0300" channel="tvcamara">
-    <title lang="pt">200 Anos da Câmara dos Deputados</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223190000 -0300" stop="20261223200000 -0300" channel="tvcamara">
-    <title lang="pt">Retrospectiva 2026</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223200000 -0300" stop="20261223203000 -0300" channel="tvcamara">
-    <title lang="pt">Especial Prêmio TAL – ALCAP 2026</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223203000 -0300" stop="20261223204500 -0300" channel="tvcamara">
-    <title lang="pt">Palavra Aberta</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223204500 -0300" stop="20261223210000 -0300" channel="tvcamara">
-    <title lang="pt">Palavra Aberta</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
   <programme start="20261223210000 -0300" stop="20261223213000 -0300" channel="tvcamara">
     <title lang="pt">Documentário Artérias</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
@@ -483,84 +375,28 @@
     <title lang="pt">Expressão Nacional</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222210000 -0300" stop="20261223003000 -0300" channel="tvjustica">
-    <title lang="pt">Eventos Palestras Aulas Magnas</title>
+  <programme start="20261226210000 -0300" stop="20261227010000 -0300" channel="tvcamara">
+    <title lang="pt">Programação TV Câmara</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223003000 -0300" stop="20261223033000 -0300" channel="tvjustica">
-    <title lang="pt">Direto do Plenário</title>
+  <programme start="20261227010000 -0300" stop="20261227050000 -0300" channel="tvcamara">
+    <title lang="pt">Programação TV Câmara</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223033000 -0300" stop="20261223040000 -0300" channel="tvjustica">
-    <title lang="pt">Saber Direito</title>
+  <programme start="20261227050000 -0300" stop="20261227090000 -0300" channel="tvcamara">
+    <title lang="pt">Programação TV Câmara</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223040000 -0300" stop="20261223050000 -0300" channel="tvjustica">
-    <title lang="pt">Revista Justiça</title>
+  <programme start="20261227090000 -0300" stop="20261227130000 -0300" channel="tvcamara">
+    <title lang="pt">Programação TV Câmara</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223050000 -0300" stop="20261223060000 -0300" channel="tvjustica">
-    <title lang="pt">Justiça Agora</title>
+  <programme start="20261227130000 -0300" stop="20261227170000 -0300" channel="tvcamara">
+    <title lang="pt">Programação TV Câmara</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223060000 -0300" stop="20261223100000 -0300" channel="tvjustica">
-    <title lang="pt">Programação TV Justiça</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223100000 -0300" stop="20261223110000 -0300" channel="tvjustica">
-    <title lang="pt">Programação TV Justiça</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223110000 -0300" stop="20261223150000 -0300" channel="tvjustica">
-    <title lang="pt">Direto do Plenário</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223150000 -0300" stop="20261223153000 -0300" channel="tvjustica">
-    <title lang="pt">Documentário</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223153000 -0300" stop="20261223160000 -0300" channel="tvjustica">
-    <title lang="pt">Jornal da Justiça</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223160000 -0300" stop="20261223163000 -0300" channel="tvjustica">
-    <title lang="pt">Iluminuras</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223163000 -0300" stop="20261223170000 -0300" channel="tvjustica">
-    <title lang="pt">Direito sem Fronteiras</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223170000 -0300" stop="20261223173000 -0300" channel="tvjustica">
-    <title lang="pt">Documentário</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223173000 -0300" stop="20261223180000 -0300" channel="tvjustica">
-    <title lang="pt">Saber Direito</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223180000 -0300" stop="20261223180500 -0300" channel="tvjustica">
-    <title lang="pt">A Voz do Brasil</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223180500 -0300" stop="20261223183000 -0300" channel="tvjustica">
-    <title lang="pt">Descomplicando</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223183000 -0300" stop="20261223190000 -0300" channel="tvjustica">
-    <title lang="pt">Jornada TST</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223190000 -0300" stop="20261223193000 -0300" channel="tvjustica">
-    <title lang="pt">Podcast BA</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223193000 -0300" stop="20261223204000 -0300" channel="tvjustica">
-    <title lang="pt">Entender Direito</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223204000 -0300" stop="20261223210000 -0300" channel="tvjustica">
-    <title lang="pt">Evento</title>
+  <programme start="20261227170000 -0300" stop="20261227210000 -0300" channel="tvcamara">
+    <title lang="pt">Programação TV Câmara</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261223210000 -0300" stop="20261224003000 -0300" channel="tvjustica">
@@ -740,235 +576,63 @@
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261225210000 -0300" stop="20261226010000 -0300" channel="tvjustica">
-    <title lang="pt">Eventos Palestras Aulas Magnas</title>
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226010000 -0300" stop="20261226013000 -0300" channel="tvjustica">
-    <title lang="pt">Via Justiça</title>
+  <programme start="20261226010000 -0300" stop="20261226023000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226013000 -0300" stop="20261226020000 -0300" channel="tvjustica">
-    <title lang="pt">Cartório Contemporâneo</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226020000 -0300" stop="20261226023000 -0300" channel="tvjustica">
-    <title lang="pt">Sergipe Justiça</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226023000 -0300" stop="20261226030000 -0300" channel="tvjustica">
+  <programme start="20261226023000 -0300" stop="20261226033000 -0300" channel="tvjustica">
     <title lang="pt">Jornal Atricon</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226030000 -0300" stop="20261226033000 -0300" channel="tvjustica">
-    <title lang="pt">Pensamento Jurídico</title>
+  <programme start="20261226033000 -0300" stop="20261226073000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226033000 -0300" stop="20261226040000 -0300" channel="tvjustica">
-    <title lang="pt">Podcast BA</title>
+  <programme start="20261226073000 -0300" stop="20261226113000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226040000 -0300" stop="20261226050000 -0300" channel="tvjustica">
-    <title lang="pt">Entender Direito</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226050000 -0300" stop="20261226073000 -0300" channel="tvjustica">
-    <title lang="pt">Saber Direito</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226073000 -0300" stop="20261226080000 -0300" channel="tvjustica">
-    <title lang="pt">Academia</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226080000 -0300" stop="20261226083000 -0300" channel="tvjustica">
-    <title lang="pt">Artigo 5º</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226083000 -0300" stop="20261226090000 -0300" channel="tvjustica">
-    <title lang="pt">Direito sem Fronteiras</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226090000 -0300" stop="20261226093000 -0300" channel="tvjustica">
-    <title lang="pt">Como Funciona Aí?</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226093000 -0300" stop="20261226100000 -0300" channel="tvjustica">
-    <title lang="pt">Repórter Justiça</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226100000 -0300" stop="20261226103000 -0300" channel="tvjustica">
-    <title lang="pt">Documentário</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226103000 -0300" stop="20261226110000 -0300" channel="tvjustica">
-    <title lang="pt">Descomplicando</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226110000 -0300" stop="20261226113000 -0300" channel="tvjustica">
-    <title lang="pt">Justiça em Questão</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226113000 -0300" stop="20261226120000 -0300" channel="tvjustica">
+  <programme start="20261226113000 -0300" stop="20261226123000 -0300" channel="tvjustica">
     <title lang="pt">Jornal Atricon</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226120000 -0300" stop="20261226140000 -0300" channel="tvjustica">
-    <title lang="pt">Justiça na Tarde</title>
+  <programme start="20261226123000 -0300" stop="20261226163000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226140000 -0300" stop="20261226143000 -0300" channel="tvjustica">
-    <title lang="pt">Conhecendo o STF</title>
+  <programme start="20261226163000 -0300" stop="20261226203000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226143000 -0300" stop="20261226150000 -0300" channel="tvjustica">
-    <title lang="pt">Plenárias</title>
+  <programme start="20261226203000 -0300" stop="20261226210000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226150000 -0300" stop="20261226153000 -0300" channel="tvjustica">
-    <title lang="pt">Jornada TST</title>
+  <programme start="20261226210000 -0300" stop="20261227010000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226153000 -0300" stop="20261226160000 -0300" channel="tvjustica">
-    <title lang="pt">STJ Notícias</title>
+  <programme start="20261227010000 -0300" stop="20261227050000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226160000 -0300" stop="20261226163000 -0300" channel="tvjustica">
-    <title lang="pt">Revista TST</title>
+  <programme start="20261227050000 -0300" stop="20261227090000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226163000 -0300" stop="20261226170000 -0300" channel="tvjustica">
-    <title lang="pt">AGU</title>
+  <programme start="20261227090000 -0300" stop="20261227130000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226170000 -0300" stop="20261226173000 -0300" channel="tvjustica">
-    <title lang="pt">Iluminuras</title>
+  <programme start="20261227130000 -0300" stop="20261227170000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226173000 -0300" stop="20261226180000 -0300" channel="tvjustica">
-    <title lang="pt">Repórter ECO</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226180000 -0300" stop="20261226190000 -0300" channel="tvjustica">
-    <title lang="pt">Arena dos Saberes</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226190000 -0300" stop="20261226200000 -0300" channel="tvjustica">
-    <title lang="pt">Noturno</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226200000 -0300" stop="20261226204000 -0300" channel="tvjustica">
-    <title lang="pt">Música Orquestrada</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261226204000 -0300" stop="20261226210000 -0300" channel="tvjustica">
-    <title lang="pt">Evento</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261222210000 -0300" stop="20261222215100 -0300" channel="tvsenado">
-    <title lang="pt">Senadoc: Ailton Krenak - O Sonho da Pedra</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261222215100 -0300" stop="20261222231900 -0300" channel="tvsenado">
-    <title lang="pt">Senadoc: Por Onde Anda Makunaíma?</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261222231900 -0300" stop="20261223000000 -0300" channel="tvsenado">
-    <title lang="pt">Senadoc</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223000000 -0300" stop="20261223003000 -0300" channel="tvsenado">
-    <title lang="pt">Agenda Econômica</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223003000 -0300" stop="20261223010000 -0300" channel="tvsenado">
-    <title lang="pt">Que Brasil é Este?</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223010000 -0300" stop="20261223013000 -0300" channel="tvsenado">
-    <title lang="pt">Em Discussão</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223013000 -0300" stop="20261223020000 -0300" channel="tvsenado">
-    <title lang="pt">TV Senado Live</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223020000 -0300" stop="20261223023000 -0300" channel="tvsenado">
-    <title lang="pt">Parlamento Brasil</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223023000 -0300" stop="20261223030000 -0300" channel="tvsenado">
-    <title lang="pt">Assunto de Estado</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223030000 -0300" stop="20261223040000 -0300" channel="tvsenado">
-    <title lang="pt">Senadoc Acervo: Lévi-Strauss, Saudades Do Brasil - 2ª Parte</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223040000 -0300" stop="20261223043000 -0300" channel="tvsenado">
-    <title lang="pt">Tela Brasil</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223043000 -0300" stop="20261223050000 -0300" channel="tvsenado">
-    <title lang="pt">Assunto de Estado</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223050000 -0300" stop="20261223053000 -0300" channel="tvsenado">
-    <title lang="pt">Cidadania</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223053000 -0300" stop="20261223060000 -0300" channel="tvsenado">
-    <title lang="pt">Senado Notícias Especial: Boletim</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223060000 -0300" stop="20261223082600 -0300" channel="tvsenado">
-    <title lang="pt">Comissão: CCJ/CSP</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223082600 -0300" stop="20261223103000 -0300" channel="tvsenado">
-    <title lang="pt">Comissão: CCT</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223103000 -0300" stop="20261223110000 -0300" channel="tvsenado">
-    <title lang="pt">Senado Notícias Especial: Boletim</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223110000 -0300" stop="20261223131800 -0300" channel="tvsenado">
-    <title lang="pt">Sessão Plenária: Sessão do Senado</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223131800 -0300" stop="20261223142200 -0300" channel="tvsenado">
-    <title lang="pt">Sessão Plenária: Sessão do Senado</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223142200 -0300" stop="20261223160000 -0300" channel="tvsenado">
-    <title lang="pt">Sessão Plenária: Sessão do Senado</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223160000 -0300" stop="20261223163000 -0300" channel="tvsenado">
-    <title lang="pt">Em Discussão</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223163000 -0300" stop="20261223170000 -0300" channel="tvsenado">
-    <title lang="pt">Senado Notícias Especial: Boletim</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223170000 -0300" stop="20261223173000 -0300" channel="tvsenado">
-    <title lang="pt">Que Brasil é Este?</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223173000 -0300" stop="20261223180000 -0300" channel="tvsenado">
-    <title lang="pt">Agenda Econômica</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223180000 -0300" stop="20261223182800 -0300" channel="tvsenado">
-    <title lang="pt">Senadoc: Boto Fé - Islamismo</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223182800 -0300" stop="20261223194800 -0300" channel="tvsenado">
-    <title lang="pt">Senadoc: Cine São Paulo</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223194800 -0300" stop="20261223210000 -0300" channel="tvsenado">
-    <title lang="pt">Senadoc: Rumo</title>
+  <programme start="20261227170000 -0300" stop="20261227210000 -0300" channel="tvjustica">
+    <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261223210000 -0300" stop="20261223211000 -0300" channel="tvsenado">
@@ -1083,32 +747,28 @@
     <title lang="pt">Senadoc: Glauco do Brasil</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261224200000 -0300" stop="20261224203000 -0300" channel="tvsenado">
-    <title lang="pt">Senadoc: Lugar de Mulher é Na Política</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261224203000 -0300" stop="20261224210000 -0300" channel="tvsenado">
+  <programme start="20261224200000 -0300" stop="20261224210000 -0300" channel="tvsenado">
     <title lang="pt">Concertos Especiais</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261224210000 -0300" stop="20261224215400 -0300" channel="tvsenado">
+  <programme start="20261224210000 -0300" stop="20261224212500 -0300" channel="tvsenado">
     <title lang="pt">Concertos Especiais</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261224215400 -0300" stop="20261224225400 -0300" channel="tvsenado">
+  <programme start="20261224212500 -0300" stop="20261224221500 -0300" channel="tvsenado">
+    <title lang="pt">Concertos Especiais</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261224221500 -0300" stop="20261224230500 -0300" channel="tvsenado">
+    <title lang="pt">Concertos Especiais</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261224230500 -0300" stop="20261225000200 -0300" channel="tvsenado">
     <title lang="pt">Senadoc: A Primeira Pedra</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261224225400 -0300" stop="20261225000000 -0300" channel="tvsenado">
+  <programme start="20261225000200 -0300" stop="20261225010000 -0300" channel="tvsenado">
     <title lang="pt">Senadoc: Santo e Jesus, Metalúrgicos</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261225000000 -0300" stop="20261225003000 -0300" channel="tvsenado">
-    <title lang="pt">Em Discussão</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261225003000 -0300" stop="20261225010000 -0300" channel="tvsenado">
-    <title lang="pt">TV Senado Live</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261225010000 -0300" stop="20261225013000 -0300" channel="tvsenado">
@@ -1144,62 +804,62 @@
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261225053000 -0300" stop="20261225060000 -0300" channel="tvsenado">
-    <title lang="pt">Senado Notícias Especial</title>
+    <title lang="pt">Senado Notícias Especial: Boletim</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225060000 -0300" stop="20261225070000 -0300" channel="tvsenado">
+  <programme start="20261225060000 -0300" stop="20261225065800 -0300" channel="tvsenado">
     <title lang="pt">Concertos em Geral</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225070000 -0300" stop="20261225075000 -0300" channel="tvsenado">
+  <programme start="20261225065800 -0300" stop="20261225074500 -0300" channel="tvsenado">
     <title lang="pt">Estúdio A</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225075000 -0300" stop="20261225091300 -0300" channel="tvsenado">
+  <programme start="20261225074500 -0300" stop="20261225090400 -0300" channel="tvsenado">
     <title lang="pt">Senadoc: Rumo</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225091300 -0300" stop="20261225094000 -0300" channel="tvsenado">
+  <programme start="20261225090400 -0300" stop="20261225093000 -0300" channel="tvsenado">
     <title lang="pt">Leituras</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225094000 -0300" stop="20261225103200 -0300" channel="tvsenado">
+  <programme start="20261225093000 -0300" stop="20261225102100 -0300" channel="tvsenado">
     <title lang="pt">Concertos em Geral</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225103200 -0300" stop="20261225111900 -0300" channel="tvsenado">
+  <programme start="20261225102100 -0300" stop="20261225110700 -0300" channel="tvsenado">
     <title lang="pt">Estúdio A</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225111900 -0300" stop="20261225125500 -0300" channel="tvsenado">
+  <programme start="20261225110700 -0300" stop="20261225124200 -0300" channel="tvsenado">
     <title lang="pt">Senadoc: Música Inesperada</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225125500 -0300" stop="20261225132300 -0300" channel="tvsenado">
+  <programme start="20261225124200 -0300" stop="20261225130900 -0300" channel="tvsenado">
     <title lang="pt">Que Brasil é Este?</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225132300 -0300" stop="20261225143400 -0300" channel="tvsenado">
+  <programme start="20261225130900 -0300" stop="20261225141900 -0300" channel="tvsenado">
     <title lang="pt">Senadoc: Sua Majestade o Rei do Ritmo - Jackson do Pandeiro</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225143400 -0300" stop="20261225153400 -0300" channel="tvsenado">
+  <programme start="20261225141900 -0300" stop="20261225152000 -0300" channel="tvsenado">
     <title lang="pt">Concertos em Geral</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225153400 -0300" stop="20261225162600 -0300" channel="tvsenado">
+  <programme start="20261225152000 -0300" stop="20261225161200 -0300" channel="tvsenado">
     <title lang="pt">Estúdio A</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225162600 -0300" stop="20261225174600 -0300" channel="tvsenado">
+  <programme start="20261225161200 -0300" stop="20261225173200 -0300" channel="tvsenado">
     <title lang="pt">Senadoc: Cine São Paulo</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225174600 -0300" stop="20261225181300 -0300" channel="tvsenado">
+  <programme start="20261225173200 -0300" stop="20261225180000 -0300" channel="tvsenado">
     <title lang="pt">Leituras</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225181300 -0300" stop="20261225183900 -0300" channel="tvsenado">
+  <programme start="20261225180000 -0300" stop="20261225183900 -0300" channel="tvsenado">
     <title lang="pt">Senadoc: Boto Fé - Catolicismo</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
@@ -1211,27 +871,27 @@
     <title lang="pt">Senadoc: Cleo</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225210000 -0300" stop="20261225215400 -0300" channel="tvsenado">
+  <programme start="20261225210000 -0300" stop="20261225215500 -0300" channel="tvsenado">
     <title lang="pt">Senadoc: A Dupla Jornada</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225215400 -0300" stop="20261225231100 -0300" channel="tvsenado">
+  <programme start="20261225215500 -0300" stop="20261225231400 -0300" channel="tvsenado">
     <title lang="pt">Senadoc: Camocim</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225231100 -0300" stop="20261226000000 -0300" channel="tvsenado">
+  <programme start="20261225231400 -0300" stop="20261226000500 -0300" channel="tvsenado">
     <title lang="pt">Senadoc: 1930 - Tempo de Revolução</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226000000 -0300" stop="20261226003000 -0300" channel="tvsenado">
+  <programme start="20261226000500 -0300" stop="20261226003300 -0300" channel="tvsenado">
     <title lang="pt">TV Senado Live</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226003000 -0300" stop="20261226010000 -0300" channel="tvsenado">
+  <programme start="20261226003300 -0300" stop="20261226010100 -0300" channel="tvsenado">
     <title lang="pt">Parlamento Brasil</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226010000 -0300" stop="20261226013000 -0300" channel="tvsenado">
+  <programme start="20261226010100 -0300" stop="20261226013000 -0300" channel="tvsenado">
     <title lang="pt">Assunto de Estado</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
@@ -1355,88 +1015,128 @@
     <title lang="pt">Senadoc: Rio, Negro</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222214500 -0300" stop="20261222222500 -0300" channel="tvverdesmares">
-    <title lang="pt">Lá na Minha Terra</title>
+  <programme start="20261226210000 -0300" stop="20261226215500 -0300" channel="tvsenado">
+    <title lang="pt">Contraplano</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222222500 -0300" stop="20261222231000 -0300" channel="tvverdesmares">
-    <title lang="pt">Por Você</title>
+  <programme start="20261226215500 -0300" stop="20261226225000 -0300" channel="tvsenado">
+    <title lang="pt">Estúdio A</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222231000 -0300" stop="20261222235000 -0300" channel="tvverdesmares">
-    <title lang="pt">Comédia Na Madruga - Vai Que Cola I</title>
+  <programme start="20261226225000 -0300" stop="20261226232000 -0300" channel="tvsenado">
+    <title lang="pt">Tela Brasil</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222235000 -0300" stop="20261223010000 -0300" channel="tvverdesmares">
-    <title lang="pt">Corujão: O Incrível Senhor Blunden</title>
+  <programme start="20261226232000 -0300" stop="20261227003700 -0300" channel="tvsenado">
+    <title lang="pt">Senadoc: Mussum - Um Filme do Cacildis</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223010000 -0300" stop="20261223030000 -0300" channel="tvverdesmares">
-    <title lang="pt">Hora Um</title>
+  <programme start="20261227003700 -0300" stop="20261227021800 -0300" channel="tvsenado">
+    <title lang="pt">Senadoc: Rio, Negro</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223030000 -0300" stop="20261223053000 -0300" channel="tvverdesmares">
-    <title lang="pt">Bom Dia Ceará</title>
+  <programme start="20261227021800 -0300" stop="20261227033000 -0300" channel="tvsenado">
+    <title lang="pt">Senadoc: Ecossistemas de Inovação</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223053000 -0300" stop="20261223063000 -0300" channel="tvverdesmares">
-    <title lang="pt">Bom Dia Brasil</title>
+  <programme start="20261227033000 -0300" stop="20261227040000 -0300" channel="tvsenado">
+    <title lang="pt">Tela Brasil</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223063000 -0300" stop="20261223073500 -0300" channel="tvverdesmares">
-    <title lang="pt">Encontro com Patrícia Poeta</title>
+  <programme start="20261227040000 -0300" stop="20261227043000 -0300" channel="tvsenado">
+    <title lang="pt">Sankofa, A África Que Te Habita</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223073500 -0300" stop="20261223084500 -0300" channel="tvverdesmares">
-    <title lang="pt">Mais Você</title>
+  <programme start="20261227043000 -0300" stop="20261227050000 -0300" channel="tvsenado">
+    <title lang="pt">Super Libris</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223084500 -0300" stop="20261223100000 -0300" channel="tvverdesmares">
-    <title lang="pt">CETV - 1ª Edição</title>
+  <programme start="20261227050000 -0300" stop="20261227053000 -0300" channel="tvsenado">
+    <title lang="pt">Cidadania</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223100000 -0300" stop="20261223102500 -0300" channel="tvverdesmares">
-    <title lang="pt">Globo Esporte</title>
+  <programme start="20261227053000 -0300" stop="20261227060000 -0300" channel="tvsenado">
+    <title lang="pt">Senado Notícias Especial</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223102500 -0300" stop="20261223114500 -0300" channel="tvverdesmares">
-    <title lang="pt">Jornal Hoje</title>
+  <programme start="20261227060000 -0300" stop="20261227063000 -0300" channel="tvsenado">
+    <title lang="pt">Ecosenado</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223114500 -0300" stop="20261223122500 -0300" channel="tvverdesmares">
-    <title lang="pt">Roque Santeiro</title>
+  <programme start="20261227063000 -0300" stop="20261227070000 -0300" channel="tvsenado">
+    <title lang="pt">Que Brasil é Este?</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223122500 -0300" stop="20261223140500 -0300" channel="tvverdesmares">
-    <title lang="pt">Sessão da Tarde: Jornada para Belém</title>
+  <programme start="20261227070000 -0300" stop="20261227080000 -0300" channel="tvsenado">
+    <title lang="pt">Concertos em Geral</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223140500 -0300" stop="20261223152500 -0300" channel="tvverdesmares">
-    <title lang="pt">Vale a Pena Ver de Novo: A Dona do Pedaço</title>
+  <programme start="20261227080000 -0300" stop="20261227090000 -0300" channel="tvsenado">
+    <title lang="pt">Estúdio A</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223152500 -0300" stop="20261223161000 -0300" channel="tvverdesmares">
-    <title lang="pt">Lá na Minha Terra</title>
+  <programme start="20261227090000 -0300" stop="20261227093000 -0300" channel="tvsenado">
+    <title lang="pt">Parlamento Brasil</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223161000 -0300" stop="20261223164000 -0300" channel="tvverdesmares">
-    <title lang="pt">CETV - 2ª Edição</title>
+  <programme start="20261227093000 -0300" stop="20261227100000 -0300" channel="tvsenado">
+    <title lang="pt">Em Discussão</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223164000 -0300" stop="20261223173000 -0300" channel="tvverdesmares">
-    <title lang="pt">Por Você</title>
+  <programme start="20261227100000 -0300" stop="20261227103000 -0300" channel="tvsenado">
+    <title lang="pt">Ecosenado</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223173000 -0300" stop="20261223183000 -0300" channel="tvverdesmares">
-    <title lang="pt">Jornal Nacional</title>
+  <programme start="20261227103000 -0300" stop="20261227110000 -0300" channel="tvsenado">
+    <title lang="pt">Que Brasil é Este?</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223183000 -0300" stop="20261223194000 -0300" channel="tvverdesmares">
-    <title lang="pt">Quem Ama Cuida</title>
+  <programme start="20261227110000 -0300" stop="20261227113000 -0300" channel="tvsenado">
+    <title lang="pt">São Florestas</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223194000 -0300" stop="20261223211500 -0300" channel="tvverdesmares">
-    <title lang="pt">Roberto Carlos - Saber Viver</title>
+  <programme start="20261227113000 -0300" stop="20261227120000 -0300" channel="tvsenado">
+    <title lang="pt">Leituras</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227120000 -0300" stop="20261227130000 -0300" channel="tvsenado">
+    <title lang="pt">Estúdio A</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227130000 -0300" stop="20261227140000 -0300" channel="tvsenado">
+    <title lang="pt">Habitar/Habitat</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227140000 -0300" stop="20261227143000 -0300" channel="tvsenado">
+    <title lang="pt">Ecosenado</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227143000 -0300" stop="20261227150000 -0300" channel="tvsenado">
+    <title lang="pt">Tela Brasil</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227150000 -0300" stop="20261227160000 -0300" channel="tvsenado">
+    <title lang="pt">Concertos em Geral</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227160000 -0300" stop="20261227163000 -0300" channel="tvsenado">
+    <title lang="pt">Leituras</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227163000 -0300" stop="20261227173000 -0300" channel="tvsenado">
+    <title lang="pt">Estúdio A</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227173000 -0300" stop="20261227180000 -0300" channel="tvsenado">
+    <title lang="pt">Tela Brasil</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227180000 -0300" stop="20261227191500 -0300" channel="tvsenado">
+    <title lang="pt">Senadoc: Ecossistemas de Inovação</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227191500 -0300" stop="20261227210000 -0300" channel="tvsenado">
+    <title lang="pt">Senadoc: Dedo na Ferida</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261223211500 -0300" stop="20261223220500 -0300" channel="tvverdesmares">
@@ -1655,11 +1355,19 @@
     <title lang="pt">Pequenas Empresas &amp; Grandes Negócios</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226053000 -0300" stop="20261226084500 -0300" channel="tvverdesmares">
+  <programme start="20261226053000 -0300" stop="20261226060000 -0300" channel="tvverdesmares">
     <title lang="pt">É de Casa</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226084500 -0300" stop="20261226100000 -0300" channel="tvverdesmares">
+  <programme start="20261226060000 -0300" stop="20261226084500 -0300" channel="tvverdesmares">
+    <title lang="pt">Mistura Boa</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261226084500 -0300" stop="20261226090500 -0300" channel="tvverdesmares">
+    <title lang="pt">Inspira &amp; Ação</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261226090500 -0300" stop="20261226100000 -0300" channel="tvverdesmares">
     <title lang="pt">CETV - 1ª Edição</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
@@ -1675,8 +1383,16 @@
     <title lang="pt">Roque Santeiro</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261226114000 -0300" stop="20261226131500 -0300" channel="tvverdesmares">
-    <title lang="pt">Sessão de Sábado</title>
+  <programme start="20261226114000 -0300" stop="20261226121500 -0300" channel="tvverdesmares">
+    <title lang="pt">Se Liga VM!</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261226121500 -0300" stop="20261226124500 -0300" channel="tvverdesmares">
+    <title lang="pt">Ceará 360º</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261226124500 -0300" stop="20261226131500 -0300" channel="tvverdesmares">
+    <title lang="pt">Especial Bodega do Lailtinho</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261226131500 -0300" stop="20261226154000 -0300" channel="tvverdesmares">
@@ -1707,83 +1423,75 @@
     <title lang="pt">Altas Horas</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222211500 -0300" stop="20261222214500 -0300" channel="tvcidade">
-    <title lang="pt">Jornal da Record 24h</title>
+  <programme start="20261226213000 -0300" stop="20261226232000 -0300" channel="tvverdesmares">
+    <title lang="pt">Supercine: Bohemian Rhapsody - A História de Freddie Mercury</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222214500 -0300" stop="20261222230000 -0300" channel="tvcidade">
-    <title lang="pt">Fala que eu te Escuto</title>
+  <programme start="20261226232000 -0300" stop="20261227000000 -0300" channel="tvverdesmares">
+    <title lang="pt">Lá na Minha Terra</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222230000 -0300" stop="20261222233000 -0300" channel="tvcidade">
-    <title lang="pt">IURD - Dicas de Amor</title>
+  <programme start="20261227000000 -0300" stop="20261227004500 -0300" channel="tvverdesmares">
+    <title lang="pt">Por Você</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222233000 -0300" stop="20261223003000 -0300" channel="tvcidade">
-    <title lang="pt">IURD - Palavra Amiga</title>
+  <programme start="20261227004500 -0300" stop="20261227025000 -0300" channel="tvverdesmares">
+    <title lang="pt">Corujão</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223003000 -0300" stop="20261223033000 -0300" channel="tvcidade">
-    <title lang="pt">IURD</title>
+  <programme start="20261227025000 -0300" stop="20261227034000 -0300" channel="tvverdesmares">
+    <title lang="pt">Santa Missa</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223033000 -0300" stop="20261223044500 -0300" channel="tvcidade">
-    <title lang="pt">Cidade 190</title>
+  <programme start="20261227034000 -0300" stop="20261227043000 -0300" channel="tvverdesmares">
+    <title lang="pt">Globo Repórter</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223044500 -0300" stop="20261223054000 -0300" channel="tvcidade">
-    <title lang="pt">Balanço Geral Manhã</title>
+  <programme start="20261227043000 -0300" stop="20261227050000 -0300" channel="tvverdesmares">
+    <title lang="pt">NE Rural</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223054000 -0300" stop="20261223065000 -0300" channel="tvcidade">
-    <title lang="pt">Fala Brasil</title>
+  <programme start="20261227050000 -0300" stop="20261227053500 -0300" channel="tvverdesmares">
+    <title lang="pt">Auto Esporte</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223065000 -0300" stop="20261223123000 -0300" channel="tvcidade">
-    <title lang="pt">Hoje em Dia</title>
+  <programme start="20261227053500 -0300" stop="20261227071500 -0300" channel="tvverdesmares">
+    <title lang="pt">Globo Rural</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223123000 -0300" stop="20261223133000 -0300" channel="tvcidade">
-    <title lang="pt">Jesus</title>
+  <programme start="20261227071500 -0300" stop="20261227081500 -0300" channel="tvverdesmares">
+    <title lang="pt">Viver Sertanejo</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223133000 -0300" stop="20261223144000 -0300" channel="tvcidade">
-    <title lang="pt">Cidade Alerta</title>
+  <programme start="20261227081500 -0300" stop="20261227093000 -0300" channel="tvverdesmares">
+    <title lang="pt">Esporte Espetacular</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223144000 -0300" stop="20261223144500 -0300" channel="tvcidade">
-    <title lang="pt">Jornal da Record 24h</title>
+  <programme start="20261227093000 -0300" stop="20261227122000 -0300" channel="tvverdesmares">
+    <title lang="pt">Temperatura Máxima</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223144500 -0300" stop="20261223150000 -0300" channel="tvcidade">
-    <title lang="pt">Cidade Alerta</title>
+  <programme start="20261227122000 -0300" stop="20261227133000 -0300" channel="tvverdesmares">
+    <title lang="pt">Em Família com Eliana</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223150000 -0300" stop="20261223161500 -0300" channel="tvcidade">
-    <title lang="pt">Cidade Alerta CE</title>
+  <programme start="20261227133000 -0300" stop="20261227143000 -0300" channel="tvverdesmares">
+    <title lang="pt">Xuxa: O Último Voo da Nave</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223161500 -0300" stop="20261223165500 -0300" channel="tvcidade">
-    <title lang="pt">Jornal da Cidade</title>
+  <programme start="20261227143000 -0300" stop="20261227173000 -0300" channel="tvverdesmares">
+    <title lang="pt">Domingão Com Huck</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223165500 -0300" stop="20261223180000 -0300" channel="tvcidade">
-    <title lang="pt">Jornal da Record</title>
+  <programme start="20261227173000 -0300" stop="20261227203000 -0300" channel="tvverdesmares">
+    <title lang="pt">Fantástico</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223180000 -0300" stop="20261223190000 -0300" channel="tvcidade">
-    <title lang="pt">Iludida</title>
+  <programme start="20261227203000 -0300" stop="20261227212000 -0300" channel="tvverdesmares">
+    <title lang="pt">Especial - Ênio Eterno</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223190000 -0300" stop="20261223193000 -0300" channel="tvcidade">
-    <title lang="pt">Reis - A Esperança</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223193000 -0300" stop="20261223211500 -0300" channel="tvcidade">
-    <title lang="pt">A Fazenda</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223211500 -0300" stop="20261223214500 -0300" channel="tvcidade">
+  <programme start="20261223213000 -0300" stop="20261223214500 -0300" channel="tvcidade">
     <title lang="pt">Jornal da Record 24h</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
@@ -1815,8 +1523,16 @@
     <title lang="pt">Fala Brasil</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261224065000 -0300" stop="20261224123000 -0300" channel="tvcidade">
+  <programme start="20261224065000 -0300" stop="20261224083000 -0300" channel="tvcidade">
     <title lang="pt">Hoje em Dia</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261224083000 -0300" stop="20261224104500 -0300" channel="tvcidade">
+    <title lang="pt">Cidade 190</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261224104500 -0300" stop="20261224123000 -0300" channel="tvcidade">
+    <title lang="pt">Balanço Geral - CE</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261224123000 -0300" stop="20261224133000 -0300" channel="tvcidade">
@@ -1847,23 +1563,15 @@
     <title lang="pt">Jornal da Record</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261224180000 -0300" stop="20261224190000 -0300" channel="tvcidade">
-    <title lang="pt">Iludida</title>
+  <programme start="20261224180000 -0300" stop="20261224200000 -0300" channel="tvcidade">
+    <title lang="pt">Cine Record Especial</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261224190000 -0300" stop="20261224193000 -0300" channel="tvcidade">
-    <title lang="pt">Reis - A Esperança</title>
+  <programme start="20261224200000 -0300" stop="20261224210000 -0300" channel="tvcidade">
+    <title lang="pt">Milagres de Jesus</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261224193000 -0300" stop="20261224211500 -0300" channel="tvcidade">
-    <title lang="pt">A Fazenda - Grande Final</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261224211500 -0300" stop="20261224214500 -0300" channel="tvcidade">
-    <title lang="pt">Jornal da Record 24h</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261224214500 -0300" stop="20261224230000 -0300" channel="tvcidade">
+  <programme start="20261224210000 -0300" stop="20261224230000 -0300" channel="tvcidade">
     <title lang="pt">Fala que eu te Escuto</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
@@ -1935,15 +1643,15 @@
     <title lang="pt">Iludida</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225190000 -0300" stop="20261225194500 -0300" channel="tvcidade">
-    <title lang="pt">Reis - A Esperança</title>
+  <programme start="20261225190000 -0300" stop="20261225193000 -0300" channel="tvcidade">
+    <title lang="pt">Até Onde ele Vai</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225194500 -0300" stop="20261225211500 -0300" channel="tvcidade">
-    <title lang="pt">Quilos Mortais</title>
+  <programme start="20261225193000 -0300" stop="20261225213000 -0300" channel="tvcidade">
+    <title lang="pt">Mauricio Manieri Classics</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261225211500 -0300" stop="20261225214500 -0300" channel="tvcidade">
+  <programme start="20261225213000 -0300" stop="20261225214500 -0300" channel="tvcidade">
     <title lang="pt">Jornal da Record 24h</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
@@ -1984,7 +1692,7 @@
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261226110000 -0300" stop="20261226113000 -0300" channel="tvcidade">
-    <title lang="pt">Estilo Hype</title>
+    <title lang="pt">Programação Record</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261226113000 -0300" stop="20261226120000 -0300" channel="tvcidade">
@@ -2011,120 +1719,68 @@
     <title lang="pt">Super Tela Especial</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222210700 -0300" stop="20261222215600 -0300" channel="tntnovelas">
-    <title lang="pt">Iludida</title>
+  <programme start="20261226220000 -0300" stop="20261226230000 -0300" channel="tvcidade">
+    <title lang="pt">Fala que eu te Escuto</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222215600 -0300" stop="20261222224500 -0300" channel="tntnovelas">
-    <title lang="pt">Iludida</title>
+  <programme start="20261226230000 -0300" stop="20261227000000 -0300" channel="tvcidade">
+    <title lang="pt">IURD - Palavra Amiga</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222224500 -0300" stop="20261222233300 -0300" channel="tntnovelas">
-    <title lang="pt">Meu Lar, Meu Destino</title>
+  <programme start="20261227000000 -0300" stop="20261227030000 -0300" channel="tvcidade">
+    <title lang="pt">IURD</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222233300 -0300" stop="20261223002100 -0300" channel="tntnovelas">
-    <title lang="pt">Meu Lar, Meu Destino</title>
+  <programme start="20261227030000 -0300" stop="20261227040000 -0300" channel="tvcidade">
+    <title lang="pt">Programa do Templo</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223002100 -0300" stop="20261223011400 -0300" channel="tntnovelas">
-    <title lang="pt">Meu Lar, Meu Destino</title>
+  <programme start="20261227040000 -0300" stop="20261227050000 -0300" channel="tvcidade">
+    <title lang="pt">Santo Culto em seu Lar</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223011400 -0300" stop="20261223020700 -0300" channel="tntnovelas">
-    <title lang="pt">Amor Sem Fim</title>
+  <programme start="20261227050000 -0300" stop="20261227053000 -0300" channel="tvcidade">
+    <title lang="pt">Conexões com Ricardo Bezerra</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223020700 -0300" stop="20261223030000 -0300" channel="tntnovelas">
-    <title lang="pt">Amor Sem Fim</title>
+  <programme start="20261227053000 -0300" stop="20261227060000 -0300" channel="tvcidade">
+    <title lang="pt">Conexão</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223030000 -0300" stop="20261223035600 -0300" channel="tntnovelas">
-    <title lang="pt">Iludida</title>
+  <programme start="20261227060000 -0300" stop="20261227070000 -0300" channel="tvcidade">
+    <title lang="pt">Totolec Show</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223035600 -0300" stop="20261223044900 -0300" channel="tntnovelas">
-    <title lang="pt">Um Milagre</title>
+  <programme start="20261227070000 -0300" stop="20261227073000 -0300" channel="tvcidade">
+    <title lang="pt">Sobre Rodas</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223044900 -0300" stop="20261223054200 -0300" channel="tntnovelas">
-    <title lang="pt">Um Milagre</title>
+  <programme start="20261227073000 -0300" stop="20261227080000 -0300" channel="tvcidade">
+    <title lang="pt">Camisa 8</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223054200 -0300" stop="20261223063500 -0300" channel="tntnovelas">
-    <title lang="pt">Amor Sem Fim</title>
+  <programme start="20261227080000 -0300" stop="20261227091500 -0300" channel="tvcidade">
+    <title lang="pt">Record Teen - Pica Pau</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223063500 -0300" stop="20261223072500 -0300" channel="tntnovelas">
-    <title lang="pt">Amor Sem Fim</title>
+  <programme start="20261227091500 -0300" stop="20261227111500 -0300" channel="tvcidade">
+    <title lang="pt">Record Teen - Todo Mundo Odeia o Chris</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223072500 -0300" stop="20261223081300 -0300" channel="tntnovelas">
-    <title lang="pt">Meu Lar, Meu Destino</title>
+  <programme start="20261227111500 -0300" stop="20261227131500 -0300" channel="tvcidade">
+    <title lang="pt">Cine Maior Especial</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223081300 -0300" stop="20261223090100 -0300" channel="tntnovelas">
-    <title lang="pt">Meu Lar, Meu Destino</title>
+  <programme start="20261227131500 -0300" stop="20261227160000 -0300" channel="tvcidade">
+    <title lang="pt">Acerte ou Caia</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223090100 -0300" stop="20261223094900 -0300" channel="tntnovelas">
-    <title lang="pt">Meu Lar, Meu Destino</title>
+  <programme start="20261227160000 -0300" stop="20261227193000 -0300" channel="tvcidade">
+    <title lang="pt">Domingo Espetacular</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223094900 -0300" stop="20261223103800 -0300" channel="tntnovelas">
-    <title lang="pt">Iludida</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223103800 -0300" stop="20261223112700 -0300" channel="tntnovelas">
-    <title lang="pt">Iludida</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223112700 -0300" stop="20261223121600 -0300" channel="tntnovelas">
-    <title lang="pt">Iludida</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223121600 -0300" stop="20261223130400 -0300" channel="tntnovelas">
-    <title lang="pt">Será Isso Amor?</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223130400 -0300" stop="20261223135200 -0300" channel="tntnovelas">
-    <title lang="pt">Será Isso Amor?</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223135200 -0300" stop="20261223144000 -0300" channel="tntnovelas">
-    <title lang="pt">Um Milagre</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223144000 -0300" stop="20261223152800 -0300" channel="tntnovelas">
-    <title lang="pt">Um Milagre</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223152800 -0300" stop="20261223161600 -0300" channel="tntnovelas">
-    <title lang="pt">Amor Sem Fim</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223161600 -0300" stop="20261223170400 -0300" channel="tntnovelas">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223170400 -0300" stop="20261223175300 -0300" channel="tntnovelas">
-    <title lang="pt">Iludida</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223175300 -0300" stop="20261223184200 -0300" channel="tntnovelas">
-    <title lang="pt">Iludida</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223184200 -0300" stop="20261223193000 -0300" channel="tntnovelas">
-    <title lang="pt">Um Milagre</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223193000 -0300" stop="20261223201800 -0300" channel="tntnovelas">
-    <title lang="pt">Será Isso Amor?</title>
-    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
-  </programme>
-  <programme start="20261223201800 -0300" stop="20261223210700 -0300" channel="tntnovelas">
-    <title lang="pt">Iludida</title>
+  <programme start="20261227193000 -0300" stop="20261227214500 -0300" channel="tvcidade">
+    <title lang="pt">Cine Record Especial</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261223210700 -0300" stop="20261223215600 -0300" channel="tntnovelas">
@@ -2479,105 +2135,121 @@
     <title lang="pt">Será Isso Amor?</title>
     <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222213000 -0300" stop="20261222223000 -0300" channel="tvjangadeiro">
-    <title lang="pt">The Noite com Danilo Gentili</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261226211400 -0300" stop="20261226220200 -0300" channel="tntnovelas">
+    <title lang="pt">Será Isso Amor?</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222223000 -0300" stop="20261222230000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Operação Mesquita</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261226220200 -0300" stop="20261226225000 -0300" channel="tntnovelas">
+    <title lang="pt">Será Isso Amor?</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261222230000 -0300" stop="20261223000000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Entretantos</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261226225000 -0300" stop="20261226233800 -0300" channel="tntnovelas">
+    <title lang="pt">Será Isso Amor?</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223000000 -0300" stop="20261223030000 -0300" channel="tvjangadeiro">
-    <title lang="pt">SBT Notícias</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261226233800 -0300" stop="20261227000400 -0300" channel="tntnovelas">
+    <title lang="pt">Amor Sem Fim</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223030000 -0300" stop="20261223040000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Se Liga Brasil</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227000400 -0300" stop="20261227011800 -0300" channel="tntnovelas">
+    <title lang="pt">Amor Sem Fim</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223040000 -0300" stop="20261223041500 -0300" channel="tvjangadeiro">
-    <title lang="pt">Quem Como Deus?</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227011800 -0300" stop="20261227020900 -0300" channel="tntnovelas">
+    <title lang="pt">Amor Sem Fim</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223041500 -0300" stop="20261223044500 -0300" channel="tvjangadeiro">
-    <title lang="pt">Terço das Santas Chagas</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227020900 -0300" stop="20261227030000 -0300" channel="tntnovelas">
+    <title lang="pt">Amor Sem Fim</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223044500 -0300" stop="20261223053000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Se Liga Brasil</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227030000 -0300" stop="20261227035600 -0300" channel="tntnovelas">
+    <title lang="pt">Iludida</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223053000 -0300" stop="20261223074500 -0300" channel="tvjangadeiro">
-    <title lang="pt">Primeiro Impacto</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227035600 -0300" stop="20261227045100 -0300" channel="tntnovelas">
+    <title lang="pt">Iludida</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223074500 -0300" stop="20261223075000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Loteria dos Sonhos</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227045100 -0300" stop="20261227054400 -0300" channel="tntnovelas">
+    <title lang="pt">Amor Sem Fim</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223075000 -0300" stop="20261223081500 -0300" channel="tvjangadeiro">
-    <title lang="pt">Futebolês</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227054400 -0300" stop="20261227063700 -0300" channel="tntnovelas">
+    <title lang="pt">Amor Sem Fim</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223081500 -0300" stop="20261223094500 -0300" channel="tvjangadeiro">
-    <title lang="pt">Barra</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227063700 -0300" stop="20261227072700 -0300" channel="tntnovelas">
+    <title lang="pt">Amor Sem Fim</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223094500 -0300" stop="20261223104000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Todo Mundo Ama</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227072700 -0300" stop="20261227081500 -0300" channel="tntnovelas">
+    <title lang="pt">Amor Sem Fim</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223104000 -0300" stop="20261223104500 -0300" channel="tvjangadeiro">
-    <title lang="pt">Loteria dos Sonhos</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227081500 -0300" stop="20261227090300 -0300" channel="tntnovelas">
+    <title lang="pt">Amor Sem Fim</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223104500 -0300" stop="20261223113000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Marisol</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227090300 -0300" stop="20261227095100 -0300" channel="tntnovelas">
+    <title lang="pt">Um Milagre</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223113000 -0300" stop="20261223123000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Marimar</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227095100 -0300" stop="20261227103900 -0300" channel="tntnovelas">
+    <title lang="pt">Um Milagre</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223123000 -0300" stop="20261223140000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Fofocalizando</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227103900 -0300" stop="20261227112700 -0300" channel="tntnovelas">
+    <title lang="pt">Um Milagre</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223140000 -0300" stop="20261223151500 -0300" channel="tvjangadeiro">
-    <title lang="pt">O Que a Vida Me Roubou</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227112700 -0300" stop="20261227121500 -0300" channel="tntnovelas">
+    <title lang="pt">Um Milagre</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223151500 -0300" stop="20261223161000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Jornal Jangadeiro</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227121500 -0300" stop="20261227130300 -0300" channel="tntnovelas">
+    <title lang="pt">Um Milagre</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223161000 -0300" stop="20261223161500 -0300" channel="tvjangadeiro">
-    <title lang="pt">Loteria dos Sonhos</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227130300 -0300" stop="20261227135100 -0300" channel="tntnovelas">
+    <title lang="pt">Será Isso Amor?</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223161500 -0300" stop="20261223164500 -0300" channel="tvjangadeiro">
-    <title lang="pt">SBT Cidades</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227135100 -0300" stop="20261227143900 -0300" channel="tntnovelas">
+    <title lang="pt">Será Isso Amor?</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223164500 -0300" stop="20261223174500 -0300" channel="tvjangadeiro">
-    <title lang="pt">SBT Brasil</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227143900 -0300" stop="20261227152700 -0300" channel="tntnovelas">
+    <title lang="pt">Será Isso Amor?</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223174500 -0300" stop="20261223190000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Amor Valente</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227152700 -0300" stop="20261227161500 -0300" channel="tntnovelas">
+    <title lang="pt">Será Isso Amor?</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223190000 -0300" stop="20261223201500 -0300" channel="tvjangadeiro">
-    <title lang="pt">Programa do Ratinho</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227161500 -0300" stop="20261227170300 -0300" channel="tntnovelas">
+    <title lang="pt">Será Isso Amor?</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
-  <programme start="20261223201500 -0300" stop="20261223213000 -0300" channel="tvjangadeiro">
-    <title lang="pt">Especial de Fim de Ano: Raça Negra</title>
-    <desc lang="pt">Programação aberta e jornalismo.</desc>
+  <programme start="20261227170300 -0300" stop="20261227175200 -0300" channel="tntnovelas">
+    <title lang="pt">Iludida</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227175200 -0300" stop="20261227184100 -0300" channel="tntnovelas">
+    <title lang="pt">Iludida</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227184100 -0300" stop="20261227193000 -0300" channel="tntnovelas">
+    <title lang="pt">Iludida</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227193000 -0300" stop="20261227201900 -0300" channel="tntnovelas">
+    <title lang="pt">Iludida</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
+  </programme>
+  <programme start="20261227201900 -0300" stop="20261227210800 -0300" channel="tntnovelas">
+    <title lang="pt">Iludida</title>
+    <desc lang="pt">Acompanhe a programação ao vivo.</desc>
   </programme>
   <programme start="20261223213000 -0300" stop="20261223223000 -0300" channel="tvjangadeiro">
     <title lang="pt">The Noite com Danilo Gentili</title>
@@ -2859,121 +2531,57 @@
     <title lang="pt">Viva a Noite</title>
     <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261222213200 -0300" stop="20261222221800 -0300" channel="globoplay">
-    <title lang="pt">O Profeta</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261226211500 -0300" stop="20261226221500 -0300" channel="tvjangadeiro">
+    <title lang="pt">Programa do João</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261222221800 -0300" stop="20261222230200 -0300" channel="globoplay">
-    <title lang="pt">Final Feliz</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261226221500 -0300" stop="20261226233000 -0300" channel="tvjangadeiro">
+    <title lang="pt">Sabadão de Todos</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261222230200 -0300" stop="20261222235200 -0300" channel="globoplay">
-    <title lang="pt">Deha - Entre O Bem E O Mal</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261226233000 -0300" stop="20261227030000 -0300" channel="tvjangadeiro">
+    <title lang="pt">SBT Notícias</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261222235200 -0300" stop="20261223004100 -0300" channel="globoplay">
-    <title lang="pt">Tropicaliente</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261227030000 -0300" stop="20261227040000 -0300" channel="tvjangadeiro">
+    <title lang="pt">Santa Missa Dominical</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261223004100 -0300" stop="20261223013300 -0300" channel="globoplay">
-    <title lang="pt">Rock Story</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261227040000 -0300" stop="20261227043000 -0300" channel="tvjangadeiro">
+    <title lang="pt">Pé na Estrada</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261223013300 -0300" stop="20261223022300 -0300" channel="globoplay">
-    <title lang="pt">Deha - Entre O Bem E O Mal</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261227043000 -0300" stop="20261227053000 -0300" channel="tvjangadeiro">
+    <title lang="pt">SBT Sports</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261223022300 -0300" stop="20261223030800 -0300" channel="globoplay">
-    <title lang="pt">Maria Mercedes</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261227053000 -0300" stop="20261227060000 -0300" channel="tvjangadeiro">
+    <title lang="pt">Webmotors</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261223030800 -0300" stop="20261223040000 -0300" channel="globoplay">
-    <title lang="pt">A Força Do Querer</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261227060000 -0300" stop="20261227070000 -0300" channel="tvjangadeiro">
+    <title lang="pt">Totolec Show</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261223040000 -0300" stop="20261223051000 -0300" channel="globoplay">
-    <title lang="pt">Belíssima</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261227070000 -0300" stop="20261227073000 -0300" channel="tvjangadeiro">
+    <title lang="pt">Carros e Consórcios</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261223051000 -0300" stop="20261223055600 -0300" channel="globoplay">
-    <title lang="pt">O Profeta</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261227073000 -0300" stop="20261227080000 -0300" channel="tvjangadeiro">
+    <title lang="pt">Notícias Impressionantes</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261223055600 -0300" stop="20261223064000 -0300" channel="globoplay">
-    <title lang="pt">Final Feliz</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261227080000 -0300" stop="20261227081500 -0300" channel="tvjangadeiro">
+    <title lang="pt">Sorteio da Tele Sena</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261223064000 -0300" stop="20261223072500 -0300" channel="globoplay">
-    <title lang="pt">Maria Mercedes</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261227081500 -0300" stop="20261227154500 -0300" channel="tvjangadeiro">
+    <title lang="pt">Domingo Legal</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
-  <programme start="20261223072500 -0300" stop="20261223081500 -0300" channel="globoplay">
-    <title lang="pt">Deha - Entre O Bem E O Mal</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223081500 -0300" stop="20261223090300 -0300" channel="globoplay">
-    <title lang="pt">O Cravo E A Rosa</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223090300 -0300" stop="20261223095100 -0300" channel="globoplay">
-    <title lang="pt">Tropicaliente</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223095100 -0300" stop="20261223105600 -0300" channel="globoplay">
-    <title lang="pt">Belíssima</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223105600 -0300" stop="20261223113800 -0300" channel="globoplay">
-    <title lang="pt">Final Feliz</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223113800 -0300" stop="20261223122500 -0300" channel="globoplay">
-    <title lang="pt">O Profeta</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223122500 -0300" stop="20261223132300 -0300" channel="globoplay">
-    <title lang="pt">Rock Story</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223132300 -0300" stop="20261223141500 -0300" channel="globoplay">
-    <title lang="pt">A Força Do Querer</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223141500 -0300" stop="20261223150000 -0300" channel="globoplay">
-    <title lang="pt">Maria Mercedes</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223150000 -0300" stop="20261223154700 -0300" channel="globoplay">
-    <title lang="pt">Os Casais Que Amamos</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223154700 -0300" stop="20261223163500 -0300" channel="globoplay">
-    <title lang="pt">Tropicaliente</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223163500 -0300" stop="20261223172300 -0300" channel="globoplay">
-    <title lang="pt">O Cravo E A Rosa</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223172300 -0300" stop="20261223181800 -0300" channel="globoplay">
-    <title lang="pt">Rock Story</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223181800 -0300" stop="20261223190800 -0300" channel="globoplay">
-    <title lang="pt">Deha - Entre O Bem E O Mal</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223190800 -0300" stop="20261223195300 -0300" channel="globoplay">
-    <title lang="pt">Maria Mercedes</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223195300 -0300" stop="20261223203000 -0300" channel="globoplay">
-    <title lang="pt">A Força Do Querer</title>
-    <desc lang="pt">Canal de Novelas.</desc>
-  </programme>
-  <programme start="20261223203000 -0300" stop="20261223211900 -0300" channel="globoplay">
-    <title lang="pt">Belíssima</title>
-    <desc lang="pt">Canal de Novelas.</desc>
+  <programme start="20261227154500 -0300" stop="20261227210000 -0300" channel="tvjangadeiro">
+    <title lang="pt">Programa Silvio Santos com Patrícia Abravanel</title>
+    <desc lang="pt">Programação aberta e jornalismo.</desc>
   </programme>
   <programme start="20261223211900 -0300" stop="20261223220600 -0300" channel="globoplay">
     <title lang="pt">O Profeta</title>
@@ -3325,6 +2933,118 @@
   </programme>
   <programme start="20261226203100 -0300" stop="20261226213100 -0300" channel="globoplay">
     <title lang="pt">Belíssima</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261226213100 -0300" stop="20261226221700 -0300" channel="globoplay">
+    <title lang="pt">O Profeta</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261226221700 -0300" stop="20261226225900 -0300" channel="globoplay">
+    <title lang="pt">Final Feliz</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261226225900 -0300" stop="20261227000000 -0300" channel="globoplay">
+    <title lang="pt">Deha - Entre O Bem E O Mal</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227004500 -0300" channel="globoplay">
+    <title lang="pt">Tropicaliente</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227004500 -0300" stop="20261227014700 -0300" channel="globoplay">
+    <title lang="pt">Rock Story</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227014700 -0300" stop="20261227023500 -0300" channel="globoplay">
+    <title lang="pt">Deha - Entre O Bem E O Mal</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227023500 -0300" stop="20261227032100 -0300" channel="globoplay">
+    <title lang="pt">Maria Mercedes</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227032100 -0300" stop="20261227040900 -0300" channel="globoplay">
+    <title lang="pt">Tropicaliente</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227040900 -0300" stop="20261227045800 -0300" channel="globoplay">
+    <title lang="pt">Tropicaliente</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227045800 -0300" stop="20261227054200 -0300" channel="globoplay">
+    <title lang="pt">Tropicaliente</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227054200 -0300" stop="20261227062500 -0300" channel="globoplay">
+    <title lang="pt">Tropicaliente</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227062500 -0300" stop="20261227070900 -0300" channel="globoplay">
+    <title lang="pt">Tropicaliente</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227070900 -0300" stop="20261227075400 -0300" channel="globoplay">
+    <title lang="pt">Tropicaliente</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227075400 -0300" stop="20261227083800 -0300" channel="globoplay">
+    <title lang="pt">Rock Story</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227083800 -0300" stop="20261227092500 -0300" channel="globoplay">
+    <title lang="pt">Rock Story</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227092500 -0300" stop="20261227101200 -0300" channel="globoplay">
+    <title lang="pt">Rock Story</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227101200 -0300" stop="20261227105900 -0300" channel="globoplay">
+    <title lang="pt">Rock Story</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227105900 -0300" stop="20261227115300 -0300" channel="globoplay">
+    <title lang="pt">Rock Story</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227115300 -0300" stop="20261227125300 -0300" channel="globoplay">
+    <title lang="pt">Belíssima</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227125300 -0300" stop="20261227135300 -0300" channel="globoplay">
+    <title lang="pt">Belíssima</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227135300 -0300" stop="20261227144200 -0300" channel="globoplay">
+    <title lang="pt">Belíssima</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227144200 -0300" stop="20261227154200 -0300" channel="globoplay">
+    <title lang="pt">Belíssima</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227154200 -0300" stop="20261227165100 -0300" channel="globoplay">
+    <title lang="pt">Belíssima</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227165100 -0300" stop="20261227175100 -0300" channel="globoplay">
+    <title lang="pt">Belíssima</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227175100 -0300" stop="20261227184600 -0300" channel="globoplay">
+    <title lang="pt">A Força Do Querer</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227184600 -0300" stop="20261227193800 -0300" channel="globoplay">
+    <title lang="pt">A Força Do Querer</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227193800 -0300" stop="20261227201500 -0300" channel="globoplay">
+    <title lang="pt">A Força Do Querer</title>
+    <desc lang="pt">Canal de Novelas.</desc>
+  </programme>
+  <programme start="20261227201500 -0300" stop="20261227211300 -0300" channel="globoplay">
+    <title lang="pt">A Força Do Querer</title>
     <desc lang="pt">Canal de Novelas.</desc>
   </programme>
 </tv>
